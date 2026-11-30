@@ -1,22 +1,14 @@
-%% 图像识别 实验2：独立实验1 2026 wsr
-
 % Student ID = 2  →  show grain number 2*5 = 10
-
-
 
 clear; close all; clc;
 
 
-
-%% 1. Load image
 
 A = imread('rice.png');
 
 figure, imshow(A), title('Original image');
 
 
-
-%% 2. Local binarization (upper + lower parts)
 
 A1 = A(1:180, :);
 
@@ -42,7 +34,6 @@ figure, imshow(B), title('binarization');
 
 
 
-%% 3. Morphological filtering
 
 se = strel('disk', 2);
 
@@ -58,7 +49,6 @@ figure, imshow(B), title('After filtering');
 
 
 
-%% Labeling and counting
 
 [L, num] = bwlabel(B);
 
@@ -72,7 +62,6 @@ title(['Labeled grains (total = ', num2str(num), ')']);
 
 
 
-%% Show grain number 10 (ID * 5)
 
 target = 2 * 5;             % = 10
 
@@ -85,8 +74,6 @@ figure, imshow(grain);
 title(['Grain #', num2str(target)]);
 
 
-
-%% Find possibly touching grains (large area)
 
 stats = regionprops(L, 'Area', 'BoundingBox', 'Centroid');
 
