@@ -1,5 +1,3 @@
-%% 图像识别 实验2：lab2.2 2026 wsr
-
 clear; close all; clc;
 
 %% Load image from Desktop

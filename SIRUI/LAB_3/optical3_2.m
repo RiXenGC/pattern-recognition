@@ -38,7 +38,7 @@ end
 toc
 fprintf('标准形式 Hough 完成\n');
 
-figure, imshow(-H, []), title('参数空间 <k,b>（蝴蝶峰）');
+figure, imshow(-H, []), title('参数空间 <k,b>');
 
 A_draw = A0;
 d = 8;                              
@@ -62,4 +62,4 @@ for pass = 1:4
     H(r1:r2, c1:c2) = 0;
 end
 
-figure, imshow(A_draw), title('标准形式检测到的直线（通常缺垂直边）');
+figure, imshow(A_draw), title('标准形式检测到的直线');

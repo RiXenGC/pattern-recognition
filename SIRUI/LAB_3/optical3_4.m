@@ -40,7 +40,7 @@ end
 toc
 fprintf('线段检测 Hough 完成\n');
 
-figure, imshow(-H, []), title('参数空间（线段）');
+figure, imshow(-H, []), title('参数空间');
 
 B = 255 * ones(h, w, 'uint8');     
 d = 6;
@@ -80,7 +80,7 @@ for pass = 1:5
     H(r1:r2, c1:c2) = 0;
 end
 
-figure, imshow(B), title('检测到的线段（白底）');
+figure, imshow(B), title('检测到的线段');
 
 A_u8 = uint8(A0);
 R = bitor(A_u8, imcomplement(B));
@@ -88,4 +88,4 @@ G = bitand(A_u8, B);
 Bl= bitand(A_u8, B);
 C = cat(3, R, G, Bl);
 
-figure, imshow(C), title('线段叠加在原图上（红色）');
+figure, imshow(C), title('线段叠加在原图上');

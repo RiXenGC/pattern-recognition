@@ -32,7 +32,7 @@ end
 toc
 fprintf('法线形式 Hough 完成\n');
 
-figure, imshow(-H, []), title('参数空间 <ρ,φ>（正弦峰）');
+figure, imshow(-H, []), title('参数空间 <ρ,φ>');
 
 
 A_draw = A0;
